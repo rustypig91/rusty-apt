@@ -168,6 +168,23 @@ Priority: optional
 Description: Rusty's Canvaz - CAN Analyzer: view, decode, plot, and simulate CAN bus traffic
  (none)
 
+Package: canvaz
+Version: 1.7.0
+Architecture: amd64
+Maintainer: Christoffer Zakrisson
+Installed-Size: 10581
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Conflicts: rusty-s-canvaz-can-analyzer
+Replaces: rusty-s-canvaz-can-analyzer
+Filename: pool/main/c/canvaz/canvaz_1.7.0_amd64.deb
+Size: 3790680
+MD5sum: ab261978d3d9648cf60759c0bdae96e9
+SHA1: 84f1786f7a469ebbc0b03da90e82bbedd0e265a8
+SHA256: 0a5a70e17e383677a149f3dd0dcbc583bd03f77295ec875597cc2fc050e164a4
+Priority: optional
+Description: Rusty's Canvaz - CAN Analyzer: view, decode, plot, and simulate CAN bus traffic
+ (none)
+
 Package: pigtail
 Version: 0.10.0-1
 Architecture: amd64
